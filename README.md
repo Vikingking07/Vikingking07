@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>Vikingking</h1>
+  <h1> Viking | Software Architect</h1>
   <p><strong>Senior Full-Stack & Mobile Software Engineer | Digital Product Architect</strong></p>
   <p>Construyendo productos digitales escalables, aplicaciones móviles multiplataforma y arquitecturas web de alto rendimiento.</p>
 </div>
